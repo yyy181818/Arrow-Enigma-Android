@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "processor_revision": "il2cpp-prebuild-v6",
-  "il2cpp_so_sha256": "92c251927a7b85c0a3796b7946985f13c1f257e47796fefc4afbbcb370062b9b",
-  "global_metadata_sha256": "18a5a98d4ff746753fb3d4a78322450899587ee69d81c4e5a6082f38164ba0b4",
+  "il2cpp_so_sha256": "92945c0571e8e760130d881d53f5273c36a35cd0cd60442db275b25e2bf6a851",
+  "global_metadata_sha256": "092601b44f5edd31b33a4db1948143e9ea16af631c710054567e622f22fb3702",
   "unity_version": "6000.6.7f1",
   "unity_template_version": "23",
   "ndk_version": "27.2.12479018",
@@ -37,7 +37,7 @@
     },
     {
       "name": "libil2cpp.so",
-      "sha256": "92c251927a7b85c0a3796b7946985f13c1f257e47796fefc4afbbcb370062b9b"
+      "sha256": "92945c0571e8e760130d881d53f5273c36a35cd0cd60442db275b25e2bf6a851"
     },
     {
       "name": "liblbelic.so",
@@ -56,5 +56,5 @@
       "sha256": "ee03496dd2c71687b951fa45201ef0f4c6166823037525b97650a8962a9368da"
     }
   ],
-  "generated_at": "2026-11-30T14:19:10+08:00"
+  "generated_at": "2026-11-30T14:49:35+08:00"
 }
